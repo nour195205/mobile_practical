@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F5F5"
+    android:padding="10dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="أفلام مميزة"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="10dp"
+        android:textColor="#333333"/>
+
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:scrollbars="none"
+        android:layout_marginBottom="10dp">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnCatAll"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="الكل"
+                android:backgroundTint="#6200EE"
+                android:textColor="#FFFFFF"
+                android:layout_marginEnd="5dp"/>
+
+            <Button
+                android:id="@+id/btnCatAction"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="أكشن"
+                android:backgroundTint="#CCCCCC"
+                android:textColor="#333333"
+                android:layout_marginEnd="5dp"/>
+
+            <Button
+                android:id="@+id/btnCatDrama"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="دراما"
+                android:backgroundTint="#CCCCCC"
+                android:textColor="#333333"
+                android:layout_marginEnd="5dp"/>
+
+            <Button
+                android:id="@+id/btnCatComedy"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:text="كوميدي"
+                android:backgroundTint="#CCCCCC"
+                android:textColor="#333333"/>
+            <Button
+                android:id="@+id/btnGoToAdd"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="+ أضف فيلم جديد"
+                android:backgroundTint="#009688"
+                android:layout_marginTop="10dp"/>
+        </LinearLayout>
+    </HorizontalScrollView>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvMovies"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+</LinearLayout>

@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="20dp">
+
+        <ImageView
+            android:id="@+id/imgDetailPoster"
+            android:layout_width="match_parent"
+            android:layout_height="250dp"
+            android:src="@mipmap/ic_launcher"
+            android:scaleType="centerCrop"
+            android:background="#DDDDDD" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:id="@+id/tvDetailTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="اسم الفيلم"
+                android:textSize="26sp"
+                android:textStyle="bold"
+                android:textColor="#000000"/>
+
+            <TextView
+                android:id="@+id/tvDetailCategory"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="تصنيف الفيلم"
+                android:textSize="16sp"
+                android:layout_marginTop="5dp"
+                android:textColor="#666666"/>
+
+            <RatingBar
+                android:id="@+id/rbDetailRating"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                style="?android:attr/ratingBarStyleSmall"
+                android:numStars="5"
+                android:isIndicator="true"
+                android:layout_marginTop="10dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="القصة:"
+                android:textStyle="bold"
+                android:layout_marginTop="20dp"/>
+
+            <TextView
+                android:id="@+id/tvDetailDesc"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="هنا وصف الفيلم..."
+                android:textSize="16sp"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginTop="5dp"
+                android:textColor="#333333"/>
+
+            <Button
+                android:id="@+id/btnAddFav"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="إضافة للمفضلة ❤️"
+                android:backgroundTint="#E91E63"
+                android:layout_marginTop="30dp"/>
+
+            <Button
+                android:id="@+id/btnShareMovie"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="مشاركة الفيلم مع أصحابي 📢"
+                android:backgroundTint="#2196F3"
+                android:layout_marginTop="10dp"/>
+
+            <Button
+                android:id="@+id/btnDeleteMovie"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="حذف الفيلم نهائياً 🗑️"
+                android:backgroundTint="#D32F2F"
+                android:layout_marginTop="10dp"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#CCCCCC"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="20dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ما رأيك في الفيلم؟ (تقييمك)"
+                android:textStyle="bold"
+                android:textSize="16sp"/>
+
+            <RatingBar
+                android:id="@+id/rbUserRating"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:numStars="5"
+                android:stepSize="1"
+                android:layout_marginTop="10dp"/>
+
+            <Button
+                android:id="@+id/btnSubmitRating"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="إرسال التقييم"
+                android:layout_marginTop="10dp"/>
+
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
