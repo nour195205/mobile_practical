@@ -1,5 +1,6 @@
 package com.example.practical;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
@@ -32,7 +33,14 @@ public class FavFragment extends Fragment {
         adapter = new MovieAdapter(getContext(), favList, new MovieAdapter.OnMovieClickListener() {
             @Override
             public void onMovieClick(Movie movie) {
-                // ممكن نسيبها فاضية لو مش عايز يفتح تفاصيل من هنا
+                Intent intent = new Intent(getContext(), DetailsActivity.class);
+                intent.putExtra("id", movie.getId());
+                intent.putExtra("title", movie.getTitle());
+                intent.putExtra("desc", movie.getDescription());
+                intent.putExtra("category", movie.getCategory());
+                intent.putExtra("rating", movie.getRating());
+                intent.putExtra("imageUri", movie.getImageUri());
+                startActivity(intent);
             }
         });
 

@@ -79,7 +79,7 @@ public class DetailsActivity extends AppCompatActivity {
                 sharingIntent.putExtra(Intent.EXTRA_SUBJECT, "ترشيح فيلم");
                 sharingIntent.putExtra(Intent.EXTRA_TEXT, shareBody);
 
-                // 3. فتح القائمة (واتساب، ماسنجر، تليجرام...)
+                // 3. فتح القائمة
                 startActivity(Intent.createChooser(sharingIntent, "شارك الفيلم عبر"));
             }
         });
