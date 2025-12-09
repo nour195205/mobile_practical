@@ -15,7 +15,10 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_alignParentBottom="true"
-        android:background="#FFFFFF"
+        android:background="@color/surface_white"
+        app:elevation="16dp"
+        app:itemIconTint="@color/primary_modern"
+        app:itemTextColor="@color/primary_modern"
         app:menu="@menu/bottom_nav" />
 
 </RelativeLayout>

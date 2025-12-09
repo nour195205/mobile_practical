@@ -1,14 +1,27 @@
-<?xml version="1.0" encoding="utf-8"?>
 <resources>
     <color name="purple_200">#FFBB86FC</color>
-    <color name="purple_500">#6200EE</color>
-    <color name="purple_700">#3700B3</color>
+    <color name="purple_500">#4C6EF5</color> <!-- Updated to Modern Indigo -->
+    <color name="purple_700">#364FC7</color> <!-- Darker Indigo -->
     <color name="teal_200">#03DAC5</color>
     <color name="teal_700">#018786</color>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
 
-    <color name="primary_color">#2196F3</color> <color name="accent_color">#FF4081</color>  <color name="background_light">#F2F6F9</color> <color name="card_bg">#FFFFFF</color>
-    <color name="text_dark">#2D3436</color>
-    <color name="text_gray">#636E72</color>
+    <!-- Modern Palette -->
+    <color name="primary_modern">#4C6EF5</color>
+    <color name="primary_variant_modern">#364FC7</color>
+    <color name="secondary_modern">#20C997</color>
+    <color name="background_modern">#F8F9FA</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="text_primary">#212529</color>
+    <color name="text_secondary">#868E96</color>
+    <color name="error_color">#FA5252</color>
+
+    <!-- Legacy mapped to modern (optional, for safety) -->
+    <color name="primary_color">@color/primary_modern</color>
+    <color name="accent_color">@color/secondary_modern</color>
+    <color name="background_light">@color/background_modern</color>
+    <color name="card_bg">@color/surface_white</color>
+    <color name="text_dark">@color/text_primary</color>
+    <color name="text_gray">@color/text_secondary</color>
 </resources>

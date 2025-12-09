@@ -17,7 +17,8 @@ public class DetailsActivity extends AppCompatActivity {
     // تعريف العناصر
     TextView tvTitle, tvDesc, tvCategory;
     RatingBar rbRating, rbUserRating;
-    Button btnAddFav, btnSubmitRating, btnDeleteMovie, btnShareMovie; // ضفنا زر المشاركة
+    Button btnAddFav, btnSubmitRating, btnShareMovie; 
+    android.widget.ImageView btnDeleteMovie; // Changed to ImageView to match XML
     DatabaseHelper db;
 
     int movieId = 0;
