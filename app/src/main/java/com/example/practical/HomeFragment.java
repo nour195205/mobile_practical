@@ -50,6 +50,7 @@ public class HomeFragment extends Fragment {
                 intent.putExtra("desc", movie.getDescription());
                 intent.putExtra("category", movie.getCategory());
                 intent.putExtra("rating", movie.getRating());
+                intent.putExtra("imageUri", movie.getImageUri());
                 startActivity(intent);
             }
         });

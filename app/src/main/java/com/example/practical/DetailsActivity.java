@@ -18,7 +18,8 @@ public class DetailsActivity extends AppCompatActivity {
     TextView tvTitle, tvDesc, tvCategory;
     RatingBar rbRating, rbUserRating;
     Button btnAddFav, btnSubmitRating, btnShareMovie; 
-    android.widget.ImageView btnDeleteMovie; // Changed to ImageView to match XML
+    android.widget.ImageView btnDeleteMovie;
+    android.widget.ImageView imgPoster; // New Image View
     DatabaseHelper db;
 
     int movieId = 0;
@@ -35,11 +36,12 @@ public class DetailsActivity extends AppCompatActivity {
         tvCategory = findViewById(R.id.tvDetailCategory);
         rbRating = findViewById(R.id.rbDetailRating);
         rbUserRating = findViewById(R.id.rbUserRating);
+        imgPoster = findViewById(R.id.imgDetailPoster); // bind image
 
         btnAddFav = findViewById(R.id.btnAddFav);
         btnSubmitRating = findViewById(R.id.btnSubmitRating);
         btnDeleteMovie = findViewById(R.id.btnDeleteMovie);
-        btnShareMovie = findViewById(R.id.btnShareMovie); // ربطنا الزرار الجديد
+        btnShareMovie = findViewById(R.id.btnShareMovie);
 
         db = new DatabaseHelper(this);
 
@@ -50,6 +52,11 @@ public class DetailsActivity extends AppCompatActivity {
             tvDesc.setText(extras.getString("desc"));
             tvCategory.setText(extras.getString("category"));
             rbRating.setRating(extras.getFloat("rating"));
+            
+            String uriString = extras.getString("imageUri");
+            if (uriString != null && !uriString.isEmpty()) {
+                imgPoster.setImageURI(android.net.Uri.parse(uriString));
+            }
         }
 
         if (movieId != 0) {
